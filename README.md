@@ -1,6 +1,6 @@
 # Enbiya Candoğan
 
-**Senior Frontend Developer · Product Engineer** · React, Next.js, TypeScript
+**Senior Frontend Developer · Product Engineer** · React, Next.js, TypeScript<br>
 Samsun, Türkiye — Hibrit / Remote
 
 [LinkedIn](https://www.linkedin.com/in/enbiya-cando%C4%9Fan-41806a231) · [E-posta](mailto:enbiyacandogan@outlook.com)
