@@ -1,21 +1,27 @@
 # Enbiya Candoğan
 
-**Frontend Developer** · React & Next.js · TypeScript
+**Senior Frontend Developer · Product Engineer** · React, Next.js, TypeScript
 Samsun, Türkiye — Hibrit / Remote
+
+[LinkedIn](https://www.linkedin.com/in/enbiya-cando%C4%9Fan-41806a231) · [E-posta](mailto:enbiyacandogan@outlook.com)
 
 ---
 
 ## Hakkımda
 
-React ve Next.js ekosisteminde **12 yılı aşkın** tecrübeyle, hem kullanıcı hem geliştirici tarafını düşünen sürdürülebilir arayüzler inşa ediyorum. Kod yazmanın ötesinde render stratejisi, state mimarisi ve component tasarımı gibi ürünün teknik yönünü belirleyen kararlar alıyorum.
+**12 yılı aşkın** süredir web ve mobil uygulamalar geliştiriyorum; son yıllarda ağırlıklı olarak React, Next.js ve TypeScript ekosisteminde ürün geliştiriyorum. Ürünü uçtan uca düşünür, render stratejisi, state mimarisi ve component tasarımı gibi teknik yönü belirleyen kararları alırım. Ağırlığım frontend'de; gerektiğinde API ve veritabanı tarafında da üretirim.
 
-- **Mimari** — feature/domain bazlı klasör yapıları, öngörülebilir state akışları, kontrol altında tutulan teknik borç
-- **Design System** — tema destekli component kütüphaneleri, design token altyapıları, tek kod tabanından çoklu marka yönetimi
-- **Performans** — Core Web Vitals, code splitting, lazy loading, bundle & image optimizasyonu
-- **Ekip** — code review kültürü, branch protection, CI onayına bağlı sürüm akışı, junior mentorluğu
-- **Mobil** — React Native ile ortak kod tabanından iOS & Android
+## Son Dönemde
 
-Şu anda **Bfy Digital**'de frontend geliştirme yapıyorum.
+- White label bir kripto borsasının yönetim panelinde (sysop + tenant, **170+ sayfa**) feature bazlı frontend mimarisi; RTK Query ile **~600 endpoint** tek bir API katmanında
+- 4 temalı, design token tabanlı **Design System** ve **~180 bileşenlik** kütüphane
+- Kripto ödeme geçidinin merchant panelini Vite'tan **Next.js 16**'ya taşıma; idempotency, 2FA onay akışı ve **Vitest ile ~700 test**
+- **SignalR** ile gerçek zamanlı order book: otomatik yeniden bağlanma, frame başına toplu güncelleme, sanallaştırılmış tablolar
+- Next.js catch-all route yapısıyla **SSR, SSG ve ISR**'ı tek sayfa mimarisinde birleştiren CMS tabanlı kurumsal web siteleri
+
+## AI-Native Geliştirme
+
+AI kodlama ajanlarını işin merkezine alan bir düzenle çalışıyorum: planlama, uygulama ve review rollerini ayıran orkestrasyon; kural dosyaları, ADR ve hook/guard'larla yönlendirme; MCP.
 
 ---
 
@@ -23,12 +29,15 @@ React ve Next.js ekosisteminde **12 yılı aşkın** tecrübeyle, hem kullanıc�
 
 | Alan | Teknolojiler |
 | --- | --- |
-| **Frontend** | React, Next.js (SSR/SSG/ISR), React Native, TypeScript, JavaScript (ES6+) |
-| **State & Form** | Redux Toolkit, RTK Query, Zustand, MobX, Context API, React Hook Form, Zod, REST API |
-| **Styling & UI** | Tailwind CSS, shadcn/ui, SCSS/BEM, Atomic Design, design token, responsive & cross-browser |
-| **Performans & SEO** | Core Web Vitals, code splitting, lazy loading, image & bundle optimizasyonu |
-| **Araçlar & Süreç** | Vite, Webpack, Gulp, Git/GitFlow, GitLab CI, code review, branch protection, Figma |
-| **Backend** | PHP, PDO, MySQL |
+| **Frontend** | React, Next.js (SSR/SSG/ISR), React Native, Vue.js, TypeScript, JavaScript (ES6+), TanStack Table & Virtual |
+| **State & Form** | Redux Toolkit, RTK Query, Zustand, MobX, Context API, React Hook Form, Zod |
+| **Styling & UI** | Tailwind CSS, shadcn/ui, SCSS/BEM, Atomic Design, design token |
+| **Realtime** | SignalR, Socket.IO, WebSocket |
+| **Backend** | PHP, Laravel, .NET, Nest.js, MySQL, PostgreSQL, Supabase |
+| **Araçlar & Süreç** | Vite, Webpack, Gulp, Git/GitFlow, GitLab CI, Vitest, code review, Figma |
+| **AI** | Claude Code, Gemini CLI, ajan orkestrasyonu, MCP |
+
+**Ürün alanları:** gerçek zamanlı borsa/finans ekranları, multi-tenant SaaS, CRM/ERP, kurumsal web, mobil
 
 ---
 
@@ -41,8 +50,6 @@ React ve Next.js ekosisteminde **12 yılı aşkın** tecrübeyle, hem kullanıc�
 | Frontend Developer | 362 Digital · Samsun | Tem 2016 – Oca 2019 |
 | Junior Frontend Developer | 362 Digital · Samsun | Haz 2013 – Tem 2016 |
 
----
-
 ## Eğitim
 
 - **Bilgisayar Programcılığı**, Ön Lisans — Ondokuz Mayıs Üniversitesi, Samsun (2016)
@@ -50,11 +57,6 @@ React ve Next.js ekosisteminde **12 yılı aşkın** tecrübeyle, hem kullanıc�
 
 ---
 
-## İletişim
-
-Yeni projeler, remote/hibrit pozisyonlar ve teknik sohbetler için açığım.
-
-- E-posta: [enbiyacandogan@outlook.com](mailto:enbiyacandogan@outlook.com)
-- LinkedIn: [enbiya-candoğan](https://www.linkedin.com/in/enbiya-cando%C4%9Fan-41806a231)
+Tam zamanlı pozisyonlar ve proje bazlı iş birlikleri için açığım.
 
 > Diller: Türkçe (anadil) · İngilizce (teknik okuma & yazma)
